@@ -1,0 +1,27 @@
+# =====================================================================
+# AQ ERP · Config de MUESTRAS (Fase 2 del reconocimiento)
+# =====================================================================
+# Copia este archivo como  config.muestras.txt  y edita las lineas.
+#
+# Una tabla por linea, en formato:
+#     esquema.tabla | columna_fecha
+#
+# - La "columna_fecha" es OPCIONAL: si la pones, la muestra trae las
+#   filas mas recientes (ORDER BY esa columna DESC). Si no la pones,
+#   trae las primeras TOP(N) que devuelva el motor.
+# - Si omites el esquema, se asume "dbo".
+# - Lineas que empiezan con # se ignoran.
+#
+# Los nombres REALES los sacas de la Fase 1 (02_tablas_por_filas.csv,
+# 03_tablas_clave.csv y 04_columnas_todas.csv). NO uses los de abajo
+# tal cual: son solo ejemplos de la forma, no nombres confirmados de WO.
+# =====================================================================
+
+# --- Ejemplos de FORMA (reemplazar por los nombres reales de World Office) ---
+# dbo.Documento            | fecha
+# dbo.DocumentoRenglon     | fecha
+# dbo.Tercero              | fechaCreacion
+# dbo.Inventario           | fecha
+# dbo.UnidadMedida
+# dbo.Bodega
+# dbo.MovimientoInventario | fecha
